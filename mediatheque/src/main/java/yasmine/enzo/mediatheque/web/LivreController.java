@@ -21,6 +21,11 @@ public class LivreController {
     public List<Livre> lister() {
         return livres;
     }
+
+    @GetMapping("/compte")
+    public int compter() {
+        return livres.size();
+    }
 }
 
 
